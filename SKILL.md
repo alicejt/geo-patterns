@@ -1,5 +1,5 @@
 ---
-name: geo-patterns
+name: geo-optimised-content
 description: >
   Interview a user to build a private GEO content profile, then plan, draft,
   edit, or review citable blog posts, guides, resource pages, documentation, and
